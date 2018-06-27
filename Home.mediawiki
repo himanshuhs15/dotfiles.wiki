@@ -1,7 +1,7 @@
 Welcome to the dotfiles wiki! Check README.md for a list of all files
 
 
-$ tree
+tree
 
 └── dotfiles
     ├── bash_aliases
