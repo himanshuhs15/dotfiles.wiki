@@ -1,9 +1,13 @@
 Welcome to the dotfiles wiki! Check README.md for a list of all files
 
+***
+
 
 $ tree
 .
 └── dotfiles
+***
+
     ├── bash_aliases
     ├── bash_profile
     ├── bashrc.hastakh
@@ -13,3 +17,11 @@ $ tree
     └── vimrc
 
 1 directory, 7 files
+
+***
+
+***
+
+***
+
+***
