@@ -1,9 +1,7 @@
-
 Welcome to the dotfiles wiki! Check README.md for a list of all files
 
 
 $ tree
-.
 └── dotfiles
     ├── bash_aliases
     ├── bash_profile
@@ -12,6 +10,7 @@ $ tree
     ├── taskrc
     ├── tmux.conf
     └── vimrc
+
 
 1 directory, 7 files
 
