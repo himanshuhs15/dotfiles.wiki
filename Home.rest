@@ -1,19 +1,29 @@
+====
 Welcome to the dotfiles wiki! Check README.md for a list of all files
+====
 
-***
+|
 
 $ tree
+ 
+└── dotfiles 
 
-└── dotfiles
     ├── bash_aliases
+
     ├── bash_profile
-    ├── bashrc.hastakh
+
+    ├── bashrc.hastakh 
+
     ├── README.md
+
     ├── taskrc
+
     ├── tmux.conf
+
     └── vimrc
 
 
+|
+
 1 directory, 7 files
 
-***
