@@ -1,3 +1,5 @@
+
+***
 Welcome to the dotfiles wiki! Check README.md for a list of all files
 
 ***
@@ -6,7 +8,6 @@ Welcome to the dotfiles wiki! Check README.md for a list of all files
 $ tree
 .
 └── dotfiles
-***
 
     ├── bash_aliases
     ├── bash_profile
@@ -18,10 +19,4 @@ $ tree
 
 1 directory, 7 files
 
-***
 
-***
-
-***
-
-***
